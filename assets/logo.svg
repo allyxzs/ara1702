@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1702">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#171006"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<line x1="34" y1="112" x2="206" y2="112" stroke="#fef3c7" stroke-width="2" opacity="0.55"/>
+<path d="M36 142 C62 150,74 128,92 82 S128 62,146 96 S184 138,204 92" fill="none" stroke="url(#g)" stroke-width="11" stroke-linecap="round"/>
+<circle cx="92" cy="82" r="10" fill="#fbbf24" stroke="#ffffff" stroke-width="3"/>
+<circle cx="146" cy="96" r="8" fill="#38bdf8" stroke="#ffffff" stroke-width="3"/>
+<circle cx="204" cy="92" r="10" fill="#fbbf24" stroke="#ffffff" stroke-width="3"/>
+<path d="M120 34 l10 10 l-10 10 l-10 -10 Z" fill="#fff7e0"/>
+<text x="120" y="202" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#fff7e0">ARA 1702</text>
+</svg>

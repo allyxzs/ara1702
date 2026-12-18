@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" role="img" aria-label="Match momentum wave chart">
+<rect width="880" height="500" fill="#171006"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#fff7e0">ARA 1702 — Momentum wave: Amber FC 2–1 Harbor United</text>
+<text x="70" y="86" font-family="monospace" font-size="15" fill="#fbbf24">Amber FC on top</text>
+<text x="70" y="446" font-family="monospace" font-size="15" fill="#38bdf8">Harbor United on top</text>
+<rect x="57.6" y="250.0" width="24.8" height="0.0" rx="3" fill="#fbbf24" opacity="0.55"/>
+<rect x="99.8" y="250.0" width="24.8" height="14.0" rx="3" fill="#38bdf8" opacity="0.55"/>
+<rect x="142.0" y="250.0" width="24.8" height="65.4" rx="3" fill="#38bdf8" opacity="0.55"/>
+<rect x="184.3" y="250.0" width="24.8" height="71.2" rx="3" fill="#38bdf8" opacity="0.55"/>
+<rect x="226.5" y="245.3" width="24.8" height="4.7" rx="3" fill="#fbbf24" opacity="0.55"/>
+<rect x="268.7" y="117.7" width="24.8" height="132.3" rx="3" fill="#fbbf24" opacity="0.55"/>
+<rect x="310.9" y="162.7" width="24.8" height="87.3" rx="3" fill="#fbbf24" opacity="0.55"/>
+<rect x="353.2" y="181.6" width="24.8" height="68.4" rx="3" fill="#fbbf24" opacity="0.55"/>
+<rect x="395.4" y="248.6" width="24.8" height="1.4" rx="3" fill="#fbbf24" opacity="0.55"/>
+<rect x="437.6" y="250.0" width="24.8" height="77.9" rx="3" fill="#38bdf8" opacity="0.55"/>
+<rect x="479.8" y="250.0" width="24.8" height="51.4" rx="3" fill="#38bdf8" opacity="0.55"/>
+<rect x="522.0" y="250.0" width="24.8" height="105.2" rx="3" fill="#38bdf8" opacity="0.55"/>
+<rect x="564.3" y="241.8" width="24.8" height="8.2" rx="3" fill="#fbbf24" opacity="0.55"/>
+<rect x="606.5" y="250.0" width="24.8" height="33.4" rx="3" fill="#38bdf8" opacity="0.55"/>
+<rect x="648.7" y="220.3" width="24.8" height="29.7" rx="3" fill="#fbbf24" opacity="0.55"/>
+<rect x="690.9" y="90.0" width="24.8" height="160.0" rx="3" fill="#fbbf24" opacity="0.55"/>
+<rect x="733.2" y="200.7" width="24.8" height="49.3" rx="3" fill="#fbbf24" opacity="0.55"/>
+<rect x="775.4" y="250.0" width="24.8" height="59.1" rx="3" fill="#38bdf8" opacity="0.55"/>
+<rect x="817.6" y="234.9" width="24.8" height="15.1" rx="3" fill="#fbbf24" opacity="0.55"/>
+<line x1="70" y1="250" x2="830" y2="250" stroke="#fef3c7" stroke-width="1.5" opacity="0.6"/>
+<polyline points="70.0,250.0 112.2,264.0 154.4,315.4 196.7,321.2 238.9,245.3 281.1,117.7 323.3,162.7 365.6,181.6 407.8,248.6 450.0,327.9 492.2,301.4 534.4,355.2 576.7,241.8 618.9,283.4 661.1,220.3 703.3,90.0 745.6,200.7 787.8,309.1 830.0,234.9" fill="none" stroke="#fff7e0" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="264.2" cy="93.7" r="9" fill="#fbbf24" stroke="#ffffff" stroke-width="2.5"/>
+<text x="238.2" y="75.7" font-family="monospace" font-size="14" font-weight="700" fill="#fbbf24">GOAL 23'</text>
+<circle cx="416.2" cy="401.4" r="9" fill="#38bdf8" stroke="#ffffff" stroke-width="2.5"/>
+<text x="390.2" y="431.4" font-family="monospace" font-size="14" font-weight="700" fill="#38bdf8">GOAL 41'</text>
+<circle cx="694.9" cy="76.1" r="9" fill="#fbbf24" stroke="#ffffff" stroke-width="2.5"/>
+<text x="668.9" y="58.1" font-family="monospace" font-size="14" font-weight="700" fill="#fbbf24">GOAL 74'</text>
+<text x="58.0" y="478" font-family="monospace" font-size="13" fill="#d6c48f">0'</text>
+<text x="184.7" y="478" font-family="monospace" font-size="13" fill="#d6c48f">15'</text>
+<text x="311.3" y="478" font-family="monospace" font-size="13" fill="#d6c48f">30'</text>
+<text x="438.0" y="478" font-family="monospace" font-size="13" fill="#d6c48f">45'</text>
+<text x="564.7" y="478" font-family="monospace" font-size="13" fill="#d6c48f">60'</text>
+<text x="691.3" y="478" font-family="monospace" font-size="13" fill="#d6c48f">75'</text>
+<text x="818.0" y="478" font-family="monospace" font-size="13" fill="#d6c48f">90'</text>
+</svg>
