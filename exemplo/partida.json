@@ -1,0 +1,114 @@
+{
+  "home": "Amber FC",
+  "away": "Harbor United",
+  "events": [
+    {
+      "minute": 4,
+      "team": "away",
+      "type": "pressure",
+      "note": "Harbor press high from kickoff"
+    },
+    {
+      "minute": 9,
+      "team": "away",
+      "type": "chance",
+      "note": "Header over the bar"
+    },
+    {
+      "minute": 14,
+      "team": "away",
+      "type": "shot",
+      "note": "Low drive, held"
+    },
+    {
+      "minute": 18,
+      "team": "home",
+      "type": "chance",
+      "note": "Counter down the right"
+    },
+    {
+      "minute": 23,
+      "team": "home",
+      "type": "goal",
+      "note": "Amber break the deadlock"
+    },
+    {
+      "minute": 31,
+      "team": "home",
+      "type": "pressure",
+      "note": "Amber pin Harbor back"
+    },
+    {
+      "minute": 36,
+      "team": "away",
+      "type": "chance",
+      "note": "Harbor grow back in"
+    },
+    {
+      "minute": 41,
+      "team": "away",
+      "type": "goal",
+      "note": "Equalizer before the break"
+    },
+    {
+      "minute": 45,
+      "team": "home",
+      "type": "shot",
+      "note": "Effort from distance"
+    },
+    {
+      "minute": 52,
+      "team": "away",
+      "type": "big_chance",
+      "note": "One on one, dragged wide"
+    },
+    {
+      "minute": 58,
+      "team": "home",
+      "type": "big_chance",
+      "note": "Off the post"
+    },
+    {
+      "minute": 63,
+      "team": "away",
+      "type": "save",
+      "note": "Harbor keeper denies Amber"
+    },
+    {
+      "minute": 68,
+      "team": "home",
+      "type": "chance",
+      "note": "Cutback blocked"
+    },
+    {
+      "minute": 74,
+      "team": "home",
+      "type": "goal",
+      "note": "Amber retake the lead"
+    },
+    {
+      "minute": 79,
+      "team": "away",
+      "type": "chance",
+      "note": "Harbor chase the game"
+    },
+    {
+      "minute": 85,
+      "team": "away",
+      "type": "big_chance",
+      "note": "Late header, inches wide"
+    },
+    {
+      "minute": 88,
+      "team": "home",
+      "type": "save",
+      "note": "Amber keeper saves the points"
+    },
+    {
+      "minute": 90,
+      "team": "home",
+      "type": "pressure",
+      "note": "Amber see it out"
+    }
+  ]
+}
